@@ -1,0 +1,23 @@
+# dependencies
+node_modules/
+
+# next.js build output
+.next/
+out/
+cache/
+
+# generated assets (copied from node_modules by scripts/copy-worker.mjs)
+public/pdf.worker.min.mjs
+
+# generated test fixtures (recreate with scripts/make_sample_*.py)
+scripts/sample.pdf
+scripts/sample_images.pdf
+scripts/ui-check*.png
+
+# logs & environment
+*.log
+.env*
+
+# misc
+.DS_Store
+.vercel/
